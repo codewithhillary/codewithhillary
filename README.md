@@ -5,9 +5,7 @@
 </p>
 
 <p align="center">
-  I like building software that feels human, looks intentional, and actually solves problems.
-  <br />
-  Not another piece of AI slop thrown onto the internet.
+  I build websites with no code sometimes.
 </p>
 
 <p align="center">
