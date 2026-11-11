@@ -1,7 +1,7 @@
 <h1 align="center">Hey 👋, I'm Hillary Nimbedam</h1>
 
 <p align="center">
-  <strong>High school student • "Full-Stack Developer" • Builder</strong>
+  <strong>High school student • Self-taught developer • Builder</strong>
 </p>
 
 <p align="center">
